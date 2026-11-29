@@ -1,8 +1,8 @@
 {
  "note": "DRIVER (c) 2026 Arda AVCI. All rights reserved. The SHA-256 of every file of this published copy and the integrity chain: index.html loads the JS with SRI, the JS pins the manifests, the manifests list each picture's SHA-256. A copy that differs is not the original: https://arda-avci.github.io/driver/",
- "version": "5.0.15-test.1",
+ "version": "5.0.15-test.2",
  "channel": "test",
- "build": "ad160a8",
+ "build": "9dbba24",
  "chain": {
   "pins": {
    "bike/manifest.json": "sha256-e4QexDbhmDGYFvfXNbkXih9K4UKv9hL+gBM3Dna50Q4=",
@@ -21,29 +21,29 @@
    "bytes": 11569,
    "sha256": "e04bf692161165c0fdb90f5c703fa9973ff6790bd2cb07c257c229f442442d15"
   },
-  "assets/audio-DkrnrFgU.js": {
-   "bytes": 100732,
-   "sha256": "2aa08a7a92e7c8e4d1342d67716f1de101aba20a9fb1ace70aa00eb77d2cf10f"
+  "assets/audio-BC1O7g0X.js": {
+   "bytes": 100919,
+   "sha256": "2e9e41af3939ac7b6276247d300ebf12b56a40839e1528ecdbbd44f358a52cca"
   },
-  "assets/bikeRider-d3c-Fswi.js": {
-   "bytes": 213538,
-   "sha256": "1dbd0ab5e96d934336a19aa7ab0001ceb900932fc3dfb100ee12b309f323d36f"
+  "assets/bikeRider-BvqlNfV4.js": {
+   "bytes": 214320,
+   "sha256": "edb9f35f188e3bc0d26368f8df4401d8481828f7239405d0a1dc851e6c8d2fe6"
   },
-  "assets/engineLab-CAMPafxT.js": {
-   "bytes": 9692,
-   "sha256": "fc699bb47f0360fa164d5eb9fe89a24067dc6e36a4db8f4edc51a28d41e48fd9"
+  "assets/engineLab-DpEAK1dM.js": {
+   "bytes": 9687,
+   "sha256": "0068075b259bda0b90476e1faa99f8dc538e7de123df16df5f405a916d29691f"
   },
-  "assets/index-TbFEZyNx.js": {
+  "assets/index-BvtNthZk.js": {
    "bytes": 2959,
-   "sha256": "12220c57cf0b626e04de5b5a2bf1b94311b66787a5faaf37a7bc1a7b59dc469b"
+   "sha256": "a0c7e5f080f8beb2f19081d51fe32db7b4d07129dd3f6de21070745d13e14e70"
   },
-  "assets/main-B7f0Vtri.js": {
-   "bytes": 1175703,
-   "sha256": "5fa847a7d8d966dad4a75b9d8fe08d887fd03d56a777f9491066cbc4ca809537"
+  "assets/main-DxLcrZTL.js": {
+   "bytes": 1179680,
+   "sha256": "0f3c45f03bf213c9e7de46d41054829e59f80787059f27c4600b08f44b550c5b"
   },
-  "assets/startGate-0iqJUZ0K.js": {
-   "bytes": 7960,
-   "sha256": "7db840df9a93f32c025345b673f1d9ba3531a40b7bc47b75fbaf7577e8a0d47a"
+  "assets/startGate-DEsNXlC_.js": {
+   "bytes": 7965,
+   "sha256": "956f62fcf0af0a5bcf14311371385e764bef43a2f0933e8b13311d5606dbb7f3"
   },
   "assets/three.module-Brb4CBx4.js": {
    "bytes": 592491,
@@ -455,7 +455,7 @@
   },
   "index.html": {
    "bytes": 5210,
-   "sha256": "0b4a8f7857fc11e7bdcd2e20eb70df6ca250b81407e12375b0000163cee24dd2"
+   "sha256": "27d91d44c5e3fb62b24e09ece7c5edd64498f865f196b72ba91301c7aeea5405"
   }
  }
 }
