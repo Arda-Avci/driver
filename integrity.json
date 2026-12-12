@@ -1,8 +1,8 @@
 {
  "note": "DRIVER (c) 2026 Arda AVCI. All rights reserved. The SHA-256 of every file of this published copy and the integrity chain: index.html loads the JS with SRI, the JS pins the manifests, the manifests list each picture's SHA-256. A copy that differs is not the original: https://arda-avci.github.io/driver/",
- "version": "5.0.15",
+ "version": "5.0.16",
  "channel": "live",
- "build": "d5628ca",
+ "build": "410754f",
  "chain": {
   "pins": {
    "bike/manifest.json": "sha256-e4QexDbhmDGYFvfXNbkXih9K4UKv9hL+gBM3Dna50Q4=",
@@ -21,29 +21,29 @@
    "bytes": 11569,
    "sha256": "e04bf692161165c0fdb90f5c703fa9973ff6790bd2cb07c257c229f442442d15"
   },
-  "assets/audio-Db0neyZk.js": {
-   "bytes": 101006,
-   "sha256": "5932800ca33f84fd4696cacfa2a3e19908e3f6c77812d9815be62c3802a65451"
+  "assets/audio-BsDlMZGn.js": {
+   "bytes": 101004,
+   "sha256": "442dbaf34d02668c4b93abe2484bfb2e65db0679e1205d80d75acd6da7ed7cd9"
   },
-  "assets/bikeRider-Cq9Se6XG.js": {
-   "bytes": 215376,
-   "sha256": "d851b05ae59172a268c503d271b556091afc1f58e53229d0bcb5a3a441889249"
+  "assets/bikeRider-DBxhYD-e.js": {
+   "bytes": 215666,
+   "sha256": "385a0b39065dd3c782bbc9cc8fb3120401da27e58e89c9270d83c559bc513a53"
   },
-  "assets/engineLab-CFk-bvGR.js": {
+  "assets/engineLab-mYTTbEd_.js": {
    "bytes": 9687,
-   "sha256": "32313c2e27595e3fdb18e00859ae432c1e758c624f685287f713a91748035bd9"
+   "sha256": "f6bef6da7515635f534820813d240ff21469f676ad217204bc5bd4977944fe19"
   },
-  "assets/index-CRoAhPaX.js": {
+  "assets/index-CHx1NmvH.js": {
    "bytes": 2959,
-   "sha256": "9f9a8b1565ca49459b7874214e7b339674f3b30cab91a170ea94d3ea4bf85a28"
+   "sha256": "e377fa061880d76af5cda4412ac6082758d6e05041b2f339376a61bc570d77af"
   },
-  "assets/main-Cf-zPsO5.js": {
-   "bytes": 1175229,
-   "sha256": "27362553c33a4d842f9d98ffda8587db3d11d10a02b03a8f5960480084cc73c5"
+  "assets/main-B0TbWPaG.js": {
+   "bytes": 1177441,
+   "sha256": "1235404bc1ee7bd51f830f465f326a9293a500e5f4828af7f60448b6b1b4a563"
   },
-  "assets/startGate-ByW6kW-t.js": {
+  "assets/startGate-DKXWEOm2.js": {
    "bytes": 7965,
-   "sha256": "e8dcfa66eb82201da4a5ffdcebec6b3fc0cb6b6d9530e342848e8107a9deb727"
+   "sha256": "f980898033419d317a6ead0ce2f768016fc4de9280c16962e515e8771605c907"
   },
   "assets/three.module-Brb4CBx4.js": {
    "bytes": 592491,
@@ -455,7 +455,7 @@
   },
   "index.html": {
    "bytes": 4870,
-   "sha256": "a25e2e15a96a8973e1278afbb8f91b98f84814b230bcea38824fc972833ea5ec"
+   "sha256": "8e5c39f5e6ee09f2418d867fbb210d6b61f88a950dbc35506c96fb5a15ae7c07"
   }
  }
 }
